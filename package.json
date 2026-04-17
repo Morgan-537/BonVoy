@@ -1,0 +1,27 @@
+{
+  "name": "bonvoy-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Morgan-537/BonVoy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Morgan-537/BonVoy/issues"
+  },
+  "homepage": "https://github.com/Morgan-537/BonVoy#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "intasend-inlinejs-sdk": "^4.0.7",
+    "mapbox-gl": "^3.21.0"
+  }
+}

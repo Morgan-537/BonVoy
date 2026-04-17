@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BonVoy | Travel Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.css' rel='stylesheet' />
+</head>
+<body>
+    <header>
+        <div class="logo">BonVoy 🌍</div>
+        <nav>
+            <button id="auth-btn">Account</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="discovery" class="card">
+            <h2>Explore Destinations</h2>
+            <div id="gallery" class="flex-row">
+                <p>Loading inspiration...</p>
+            </div>
+        </section>
+
+        <section id="vault" class="card">
+            <h2>Group Vault</h2>
+            <div class="vault-content">
+                <div class="balance-display">
+                    <p>Total Group Fund</p>
+                    <h1 id="total-balance">Ksh 0.00</h1>
+                </div>
+                <div class="payment-controls">
+                    <input type="number" id="deposit-amount" value="1000" min="10">
+                    <button id="deposit-btn">Deposit to Vault</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="navigation" class="card">
+            <h2>Trip Map</h2>
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.9.1/mapbox-gl.js'></script>
+    <script src="https://www.intasend.com/static/js/intasend-inline.js"></script>
+    <script src="https://unpkg.com/intasend-inlinejs-sdk@3.0.4/build/intasend-inline.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
