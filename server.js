@@ -14,7 +14,9 @@ app.get('/', (req, res) => {
 // Route to securely share the Mapbox key with the frontend
 app.get('/config', (req, res) => {
   res.json({
-    mapboxKey: process.env.MAPBOX_KEY
+    mapboxKey: process.env.MAPBOX_KEY,
+    unsplashKey: process.env.UNSPLASH_KEY,
+    intaSendKey: process.env.INTASEND_KEY
   });
 });
 
